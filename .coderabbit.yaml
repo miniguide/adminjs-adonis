@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+# Pushes are re-reviewed only on an explicit `@coderabbitai review`; usage is billed per reviewed file.
+# lib/ is build output committed for git installs; review the source instead.
+reviews:
+  path_filters:
+    - "!lib/**"
+  auto_review:
+    auto_incremental_review: false
